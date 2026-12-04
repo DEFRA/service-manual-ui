@@ -1,5 +1,5 @@
 ---
-title: Making guidance easier to find and trust
+title: Improving payment guidance
 caption: Our projects
 description: We are working with the Rural Payments Agency to make one area of guidance easier to find, trust and keep up to date.
 layout: section
@@ -25,7 +25,7 @@ breadcrumbItems:
     href: /ai-toolkit
   - text: Our projects
     href: /ai-toolkit/projects
-  - text: Making guidance easier to find and trust
+  - text: Improving payment guidance
 supportBox:
   title: Follow this project
   description: Get in touch if your team has a large set of guidance that is hard to search or keep up to date.
