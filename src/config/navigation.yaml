@@ -47,14 +47,24 @@ nav-ai-projects:
     items:
       - text: How we score a request
         href: /ai-toolkit/projects/how-we-score
-  - title: Current pilots
+  - title: Current pilot projects
     items:
-      - text: Making guidance easier to find and trust
+      - text: Improving payment guidance
         href: /ai-toolkit/projects/guidance-easier-to-find
-      - text: Checking spending against policy
+      - text: Checking expenses claims
         href: /ai-toolkit/projects/checking-spending-against-policy
-      - text: Finding content that needs fixing
+      - text: Finding content to fix
         href: /ai-toolkit/projects/content-that-needs-fixing
+  - title: Finished pilot projects
+    items:
+      - text: Finding ancient trees
+        href: /ai-toolkit/projects/finding-ancient-trees
+      - text: Planning flood defences
+        href: /ai-toolkit/projects/planning-flood-defence-investment
+      - text: Converting risk registers
+        href: /ai-toolkit/projects/risk-registers-in-one-format
+      - text: Writing business cases
+        href: /ai-toolkit/projects/planning-a-business-case
 
 # Accessibility section navigation
 nav-accessibility:

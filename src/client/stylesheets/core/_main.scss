@@ -57,3 +57,14 @@ main code {
     scroll-behavior: auto !important; // stylelint-disable-line declaration-no-important
   }
 }
+
+// Section pages: keep a single word from sitting alone on the last line of a
+// paragraph or list item. The lead paragraph is short, so balance its lines
+// instead. Browsers that do not support text-wrap wrap as normal.
+.app-section-content :is(p, li) {
+  text-wrap: pretty;
+}
+
+.app-section-content .govuk-body-l {
+  text-wrap: balance;
+}

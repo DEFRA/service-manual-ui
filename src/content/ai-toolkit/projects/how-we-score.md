@@ -1,7 +1,7 @@
 ---
 title: How we score a request
 caption: Our projects
-description: A panel scores every request against 8 criteria. We use the same 8 every time, so we can compare one request with another.
+description: A panel scores every request against the same 8 criteria, so we can compare them fairly.
 layout: section
 sectionTitle: Our projects
 sectionNav: nav-ai-projects

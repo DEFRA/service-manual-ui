@@ -29,19 +29,21 @@
 }
 
 // ── Project list ──
-// The projects stacked full width, using the radar card from the tools pages
-// so both sections of the toolkit share one card. No brand colour and no
-// grid: the tools pages are a single column of restrained components, and
-// this follows them.
+// The radar card from the tools pages, so both sections of the toolkit share
+// one card. Two across from tablet width, so a longer list does not turn into
+// a long scroll. No brand colour.
 
 .app-project-list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
   margin: 0 0 30px;
   padding: 0;
   list-style: none;
-}
 
-.app-project-list .app-radar-card {
-  margin-bottom: 16px;
+  @media (min-width: 48.0625em) {
+    grid-template-columns: 1fr 1fr;
+  }
 }
 
 // The stat card is a link on the hub layout, so it darkens on hover. Here the
