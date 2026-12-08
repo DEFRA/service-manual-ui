@@ -17,6 +17,8 @@ Content design makes services easy to understand and use. It involves planning, 
 
 Defra uses content designers in all phases of delivery, from Discovery to Live. Read the [Government Digital and Data Profession Capability Framework definition of a content designer’s role](https://ddat-capability-framework.service.gov.uk/role/content-designer).
 
+Find out more about [having a content designer on your team](/content/having-a-content-designer).
+
 ## Content standards
 
 When writing content for Defra services, content designers must follow the:
