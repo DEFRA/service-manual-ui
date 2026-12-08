@@ -26,6 +26,7 @@ export const markdownRoutes = [
   '/accessibility/test-for-accessibility',
   '/components',
   '/content',
+  '/content/having-a-content-designer',
   '/content/inclusive-clear-language',
   '/content/designing-different-content-types',
   '/content/sharing-designs-recording-decisions',

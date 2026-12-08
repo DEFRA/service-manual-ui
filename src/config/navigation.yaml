@@ -118,6 +118,8 @@ nav-content:
         href: /content
   - title: Content design best practice
     items:
+      - text: Having a content designer on your team
+        href: /content/having-a-content-designer
       - text: Inclusive, clear language
         href: /content/inclusive-clear-language
       - text: Designing for different content types
