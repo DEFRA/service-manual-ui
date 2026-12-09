@@ -83,4 +83,6 @@ If you have an idea, start by checking it in 5 questions. Someone from the team 
 
 <a href="/ai-toolkit/triage/question-1" role="button" draggable="false" class="govuk-button" data-module="govuk-button">Check if AI is right for your idea</a>
 
-<p class="govuk-body">Got an idea for what we should do next?<br>Email <a class="govuk-link" href="mailto:AICapabilityAndEnablement@defra.gov.uk">AICapabilityAndEnablement@defra.gov.uk</a></p>
+<p class="govuk-body">Got an idea for what we should do next?</p>
+
+<p class="govuk-body">Email <a class="govuk-link" href="mailto:AICapabilityAndEnablement@defra.gov.uk">AICapabilityAndEnablement@defra.gov.uk</a></p>
