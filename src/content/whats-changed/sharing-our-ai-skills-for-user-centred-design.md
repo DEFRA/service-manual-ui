@@ -78,4 +78,6 @@ Before you point them at real material, check [Using data with AI](/ai-toolkit/g
 
 <a href="https://github.com/DEFRA/defra-ai-plugins" role="button" draggable="false" class="govuk-button" data-module="govuk-button">See the skills on GitHub</a>
 
-<p class="govuk-body">Found something wrong or missing in a skill?<br>Email <a class="govuk-link" href="mailto:AICapabilityAndEnablement@defra.gov.uk">AICapabilityAndEnablement@defra.gov.uk</a></p>
+<p class="govuk-body">Found something wrong or missing in a skill?</p>
+
+<p class="govuk-body">Email <a class="govuk-link" href="mailto:AICapabilityAndEnablement@defra.gov.uk">AICapabilityAndEnablement@defra.gov.uk</a></p>

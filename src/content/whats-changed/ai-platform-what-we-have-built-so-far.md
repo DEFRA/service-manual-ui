@@ -137,4 +137,6 @@ Next, we will:
 - add agent workflows that call tools over several steps and use retrieval-augmented generation (RAG), including hosting agents
 - host [Model Context Protocol (MCP)](/ai-toolkit/tools/model-context-protocol) servers and endpoints, and look at agent-to-agent (A2A) capabilities
 
-<p class="govuk-body">If your team is building a service that needs AI models, agent hosting or AI coding tools, we would like to hear from you.<br>Email <a class="govuk-link" href="mailto:AICapabilityAndEnablement@defra.gov.uk?subject=AI%20platform">AICapabilityAndEnablement@defra.gov.uk</a></p>
+<p class="govuk-body">If your team is building a service that needs AI models, agent hosting or AI coding tools, we would like to hear from you.</p>
+
+<p class="govuk-body">Email <a class="govuk-link" href="mailto:AICapabilityAndEnablement@defra.gov.uk?subject=AI%20platform">AICapabilityAndEnablement@defra.gov.uk</a></p>
