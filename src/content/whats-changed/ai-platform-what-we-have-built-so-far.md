@@ -90,14 +90,19 @@ The portal also has:
 
 ## Safe by design
 
-We built the controls in from the start, rather than adding them later.
+We have built security into the platform from the start, and will continue to strengthen its safeguards as it develops.
 
-- The portal only offers models that run in UK or EU data centres. It never offers 'Global' deployments, where data can be processed anywhere in the world.
-- Teams never get the AI provider's keys, or access to the cloud resources behind the platform. Every call goes through one central gateway.
-- The gateway checks every call. First comes a general check, the same for every team. Then the team's own rule runs.
-- Keys for development are kept in a secure vault, and private networking is built in.
-- We restrict some types of model and deployment, and set limits and budgets.
-- Our administrators will be able to switch off a team's access or credentials in an emergency.
+- The portal only offers models and services that process data in UK or EU data centres. We will not offer options that allow data to be processed outside those regions.
+- Teams never receive the AI provider's keys or direct access to the cloud resources behind the platform. Every model request goes through one central gateway.
+- The gateway applies a common set of security checks to every request, followed by additional controls for each team's needs.
+- We will build in content filters to help detect and block harmful content in prompts and model responses.
+- We will also add safeguards against prompt injection: attempts to make the AI ignore its instructions or bypass its controls. These safeguards will help detect and block malicious instructions in user inputs.
+- Development credentials are kept in a secure vault, and private networking is built into the platform.
+- We restrict which models and deployment options teams can use, and apply usage limits and budgets to help manage demand and costs.
+- We will maintain an audit trail of platform access and activity, and monitor for unusual activity.
+- Our administrators will be able to suspend a team's access or revoke its credentials in an emergency.
+
+We will test and review these safeguards as models, threats and uses change. These controls help reduce risk, and we provide [dedicated guidance](/ai-toolkit/deliver-with-ai) to teams to evaluate their applications, check AI outputs and keep people accountable for decisions.
 
 ### Everything is code
 
