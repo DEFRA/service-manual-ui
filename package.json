@@ -22,8 +22,8 @@
     "test": "run-s build:frontend test:js",
     "test:js": "cross-env TZ=UTC vitest run --coverage",
     "test:watch": "cross-env TZ=UTC vitest",
-    "server:watch": "nodemon --exec \"node --env-file-if-exists .env --inspect=0.0.0.0\" --ext js,json --legacy-watch ./src",
-    "server:debug": "nodemon --exec \"node --env-file-if-exists .env --inspect-brk=0.0.0.0\" --ext js,json --legacy-watch ./src",
+    "server:watch": "nodemon --exec \"node --env-file-if-exists .env --inspect=127.0.0.1:9229\" --ext js,json --legacy-watch ./src",
+    "server:debug": "nodemon --exec \"node --env-file-if-exists .env --inspect-brk=127.0.0.1:9229\" --ext js,json --legacy-watch ./src",
     "start": "run-s build:frontend start:server",
     "start:server": "NODE_ENV=production node --use-strict .",
     "setup:husky": "node --input-type=module -e \"try { (await import('husky')).default() } catch (e) { if (e.code !== 'ERR_MODULE_NOT_FOUND') throw e }\""

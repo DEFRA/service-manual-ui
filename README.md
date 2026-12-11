@@ -253,6 +253,12 @@ A local environment with:
 docker compose up --build -d
 ```
 
+To debug on `localhost:9229`:
+
+```bash
+docker compose -f compose.yml -f compose.debug.yaml up --build
+```
+
 ### Dependabot
 
 Dependabot is configured in [.github/dependabot.yml](.github/dependabot.yml). Each week it opens at most 4 pull
