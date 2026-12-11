@@ -1,7 +1,6 @@
 ARG PORT=3000
 
 FROM defradigital/node-development:3.2.4-node22.23.4 AS development
-LABEL uk.gov.defra.ffc.parent-image=defradigital/node-development:3.2.4-node22.23.4
 
 ENV TZ="Europe/London"
 
@@ -23,7 +22,6 @@ ENV NODE_ENV=production
 RUN npm run build:frontend
 
 FROM defradigital/node:3.2.4-node22.23.4 AS production
-LABEL uk.gov.defra.ffc.parent-image=defradigital/node:3.2.4-node22.23.4
 
 ENV TZ="Europe/London"
 
