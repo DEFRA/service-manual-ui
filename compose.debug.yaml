@@ -1,0 +1,5 @@
+services:
+  your-frontend:
+    command: ['node', '--inspect-brk=0.0.0.0:9229', 'src']
+    ports:
+      - '127.0.0.1:9229:9229'
