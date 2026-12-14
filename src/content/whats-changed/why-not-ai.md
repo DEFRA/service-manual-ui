@@ -3,7 +3,7 @@ title: Why not AI?
 date: 2026-12-14
 type: Blog post
 author: Kate Richards (Project Manager) and Chris Leo (Design Lead)
-summary: AI is good at what has been recorded. Much of what makes a service work never was.
+summary: AI is good at what has been recorded. Much of what makes a service work has never been written down.
 ---
 
 Our team helps Defra use artificial intelligence (AI). A lot of that work is saying "no", "not yet" or "not that part".
